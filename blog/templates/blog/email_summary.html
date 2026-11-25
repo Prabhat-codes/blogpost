@@ -1,0 +1,11 @@
+{% extends "blog/base.html" %}
+{% block content %}
+<div class="content-section">
+    <legend class="border-bottom mb-4">Blog summary</legend>
+    {% include "blog/summary_table.html" %}
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-outline-info">Email this to me</button>
+    </form>
+</div>
+{% endblock content %}

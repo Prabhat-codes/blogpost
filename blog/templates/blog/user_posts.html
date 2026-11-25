@@ -1,11 +1,10 @@
 {% extends "blog/base.html" %}
 {% block content%}
-<h1 class="mb-3">Posts by {{ view.kwargs.username }} ({{page_obj.paginator.count}})</h1>
+<h1 class="mb-3">Posts by {{ author.username }} ({{page_obj.paginator.count}})</h1>
 <div class="media">
-    <img class="rounded-circle account-img" src="{{ user.profile.image.url }}">
+    <img class="rounded-circle account-img" src="{{ author.profile.image.url }}" alt="">
     <div class="media-body">
-        <h2 class="account-heading">{{view.kwargs.username}}</h2>
-        <p class="text-secondary">{{view.kwargs.email}}</p>
+        <h2 class="account-heading">{{ author.username }}</h2>
     </div>
 </div>
 {%for post in posts%}

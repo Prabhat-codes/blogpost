@@ -1,0 +1,20 @@
+<table class="table" style="border-collapse: collapse; text-align: left;">
+    <thead>
+        <tr>
+            <th style="padding: 6px 16px 6px 0;">Author</th>
+            <th style="padding: 6px 0;">Posts</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for author in authors %}
+        <tr>
+            <td style="padding: 6px 16px 6px 0;">{{ author.username }}</td>
+            <td style="padding: 6px 0;">{{ author.total }}</td>
+        </tr>
+        {% endfor %}
+        <tr>
+            <td style="padding: 6px 16px 6px 0;"><strong>Total</strong></td>
+            <td style="padding: 6px 0;"><strong>{{ total }}</strong></td>
+        </tr>
+    </tbody>
+</table>

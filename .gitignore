@@ -1,0 +1,16 @@
+# local database and uploads
+db.sqlite3
+media/profile_pics/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# collected static files
+staticfiles/
+
+# local settings and secrets
+.env*
+.vercel
