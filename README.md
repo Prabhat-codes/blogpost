@@ -6,7 +6,7 @@ A blogging website built while learning Django. It is for anyone who wants to tr
 
 **Tech stack:** Python, Django 4.2, SQLite, django-crispy-forms, Bootstrap 4, Pillow and WhiteNoise.
 
-**Live demo:** coming soon
+**Live demo:** https://prabhat-django-blog.vercel.app
 
 ## Run
 
